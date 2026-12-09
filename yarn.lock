@@ -4831,8 +4831,8 @@ __metadata:
   linkType: hard
 
 "testcafe@npm:^3.5.0":
-  version: 3.7.8
-  resolution: "testcafe@npm:3.7.8"
+  version: 3.7.9
+  resolution: "testcafe@npm:3.7.9"
   dependencies:
     "@babel/core": "npm:^7.23.2"
     "@babel/plugin-proposal-decorators": "npm:^7.23.2"
@@ -4932,7 +4932,7 @@ __metadata:
     url-to-options: "npm:^2.0.0"
   bin:
     testcafe: bin/testcafe-with-v8-flag-filter.js
-  checksum: 10c0/3478ca5a849ac84d38291e0a7ff1755f199bd70133a2a6b608056eca97ce572606ccdf25ff5f6a68cddcd25c43400fba69d2218b220135cef5971cacd7061fa0
+  checksum: 10c0/38a98450d65453b3f734ebaf1542b138cc9b6457d7c3dda517cf12d890fc1ebfca881e231844b4c0f68509aaa8f8fa2c86f5cf0479c44fd687b260aa09c7dba5
   languageName: node
   linkType: hard
 
